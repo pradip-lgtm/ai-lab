@@ -3,7 +3,7 @@
 
 Learning AI from the inside, in public: from my first line of Python to neural networks, written by hand.
 
-I'm a CTO who started Python in December 2026. Instead of only calling AI APIs, I'm writing the maths that makes models learn: values, gradients, `backward()`, loss functions and gradient descent. Every step is a Jupyter notebook with tests.
+Instead of only calling AI APIs, I'm writing the maths that makes models learn: values, gradients, `backward()`, loss functions and gradient descent. Every step is a Jupyter notebook with tests.
 
 ## Project: SaveSense
 
